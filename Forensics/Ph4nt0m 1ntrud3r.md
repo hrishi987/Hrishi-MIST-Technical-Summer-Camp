@@ -16,5 +16,3 @@ code goes here
 > picoCTF{1t_w4snt_th4t_34sy_tbh_4r_f318db22}
 
 ### Resources
-[info](https://www.file-recovery.com/jpg-signature-format.htm)
-https://hexed.it/
